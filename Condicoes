@@ -1,0 +1,23 @@
+algoritmo "entrada_evento"
+var
+  idade: inteiro
+  tem_convite: logico
+  funcionario: logico
+  
+  inicio
+    escreval("Digite sua idade: ")
+    leia(idade)
+
+    escreval("Tem convite? (verdadeiro/falso): ")
+    leia(tem_convite)
+    
+    // escreval("É funcionário do evento? (verdadeiro/falso): ")
+    // leia(funcionario)
+    se ((idade >= 18 e tem_convite) ou funcionario) entao
+    // se ((funcionario ou tem_convite) e idade > 18) entao
+    // se nao(idade > 19 e tem_convite) entao
+      escreval("Entrada permitida")
+    senao
+      escreval("Entrada negada")
+    fimse
+  fimalgoritmo
